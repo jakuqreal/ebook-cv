@@ -1,5 +1,5 @@
 // Checkout Naffy. Zaktualizuj cenę w index.html, jeśli zmienisz ją w ofercie.
-const CHECKOUT_URL = "https://www.naffy.io/jakuq-/cv-ktore-pasuje-do-oferty-akd";
+const CHECKOUT_URL = "https://www.naffy.io/jakuk/cv-ktore-pasuje-do-oferty-akd";
 
 const navToggle = document.querySelector(".nav-toggle");
 const mainNav = document.querySelector(".main-nav");
