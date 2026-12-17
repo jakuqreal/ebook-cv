@@ -10,13 +10,13 @@ Otwórz index.html w przeglądarce albo uruchom prosty serwer statyczny w tym fo
 
 Cena widoczna na stronie wynosi 40,00 zł. Przyciski zakupu prowadzą do oferty Naffy, gdzie można zapłacić BLIK-iem lub kartą. Płatności obsługuje Stripe. Linki do regulaminu i polityki prywatności sprzedawcy oraz Naffy znajdują się w stopce.
 
-Przed publicznym uruchomieniem sprawdź, czy cena, opis produktu i sposób dostarczenia pliku na stronie Naffy są aktualne. Pełny płatny PDF nie znajduje się w publicznym repozytorium.
+Sprawdź, czy cena, opis produktu i sposób dostarczania pliku w ofercie Naffy odpowiadają stronie. Pełny płatny PDF nie znajduje się w publicznym repozytorium.
 
 ## Automatyczne wdrożenia
 
 Repozytorium jakuqreal/ebook-cv jest połączone z projektem Netlify ebook-cv. Każdy push do gałęzi main automatycznie publikuje nową wersję. Projekt nie wymaga komendy budowania, a katalog publikacji to kropka — ustawienia są w netlify.toml.
 
-W tej chwili strona Netlify jest prywatna. Ustaw ją jako publiczną w Netlify, gdy będziesz gotowy(-a) do jej udostępnienia.
+Strona Netlify jest publicznie dostępna pod adresem https://ebook-cv.netlify.app/.
 
 ## Zawartość publiczna
 
