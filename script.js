@@ -1,9 +1,5 @@
-/*
-  PRZED PUBLIKACJĄ: wklej tutaj pełny, bezpieczny link do koszyka Naffy,
-  Easycart lub innej platformy. Bez linku przyciski pokazują wyłącznie
-  informację demonstracyjną i nie uruchamiają płatności.
-*/
-const CHECKOUT_URL = "";
+// Checkout Naffy. Zaktualizuj cenę w index.html, jeśli zmienisz ją w ofercie.
+const CHECKOUT_URL = "https://www.naffy.io/jakuq-/cv-ktore-pasuje-do-oferty-akd";
 
 const navToggle = document.querySelector(".nav-toggle");
 const mainNav = document.querySelector(".main-nav");
