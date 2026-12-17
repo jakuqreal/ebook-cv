@@ -33,9 +33,9 @@ buyButtons.forEach((button) => {
         window.location.assign(checkout.href);
       } catch (error) {
         if (demoDialog?.showModal) {
-          demoDialog.querySelector("#demo-title").textContent = "Sprawdź link do płatności";
+          demoDialog.querySelector("#demo-title").textContent = "Nie udało się otworzyć płatności";
           demoDialog.querySelector(".dialog-ok").textContent = "Zamknij";
-          demoDialog.querySelector(".demo-dialog p").textContent = "W pliku script.js wstaw pełny, poprawny link HTTPS do koszyka.";
+          demoDialog.querySelector(".demo-dialog p").textContent = "Spróbuj ponownie albo przejdź bezpośrednio na stronę oferty Naffy.";
           demoDialog.showModal();
         }
       }
