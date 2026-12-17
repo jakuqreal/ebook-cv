@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-labelledby="title desc">
+  <title id="title">Mapa dopasowania CV do ogłoszenia</title>
+  <desc id="desc">Schemat pokazuje przejście od ogłoszenia, przez prawdziwe przykłady doświadczenia, do uporządkowanego CV.</desc>
+  <rect x="1" y="1" width="758" height="308" rx="24" fill="#f2f0e8" stroke="#e1ddd2"/>
+  <g transform="translate(34 45)">
+    <rect width="180" height="220" rx="16" fill="#fffdf8" stroke="#d7d9d3"/>
+    <path d="M22 30h82" stroke="#315d66" stroke-width="9" stroke-linecap="round"/>
+    <path d="M22 54h133" stroke="#cad3cf" stroke-width="6" stroke-linecap="round"/>
+    <rect x="19" y="78" width="141" height="28" rx="7" fill="#f7e6dc"/>
+    <circle cx="33" cy="92" r="5" fill="#d96d51"/>
+    <path d="M47 92h96" stroke="#d1a493" stroke-width="6" stroke-linecap="round"/>
+    <path d="M22 127h124M22 148h91M22 176h127M22 197h79" stroke="#cad3cf" stroke-width="6" stroke-linecap="round"/>
+    <path d="M128 24h28v26h-28z" fill="#dfe9e4"/>
+  </g>
+  <path d="M232 155h42m-11-11 11 11-11 11" fill="none" stroke="#d96d51" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(289 45)">
+    <rect width="180" height="220" rx="16" fill="#e2ece6" stroke="#c5d5ce"/>
+    <circle cx="38" cy="44" r="16" fill="#315d66"/>
+    <path d="M31 44h14M38 37v14" stroke="#fffdf8" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M67 39h83M67 54h58" stroke="#315d66" stroke-width="7" stroke-linecap="round"/>
+    <rect x="20" y="82" width="140" height="40" rx="9" fill="#fffdf8"/>
+    <circle cx="37" cy="102" r="6" fill="#d96d51"/>
+    <path d="M53 102h88" stroke="#aabdb5" stroke-width="6" stroke-linecap="round"/>
+    <rect x="20" y="136" width="140" height="40" rx="9" fill="#fffdf8"/>
+    <circle cx="37" cy="156" r="6" fill="#d96d51"/>
+    <path d="M53 156h72" stroke="#aabdb5" stroke-width="6" stroke-linecap="round"/>
+    <path d="M20 197h106" stroke="#aabdb5" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M487 155h42m-11-11 11 11-11 11" fill="none" stroke="#d96d51" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(545 45)">
+    <rect width="180" height="220" rx="16" fill="#fffdf8" stroke="#d7d9d3"/>
+    <circle cx="38" cy="43" r="16" fill="#dce8e2"/>
+    <path d="M31 47c2-9 12-9 14 0" fill="#315d66"/>
+    <circle cx="38" cy="37" r="5" fill="#315d66"/>
+    <path d="M67 37h82M67 52h55" stroke="#315d66" stroke-width="7" stroke-linecap="round"/>
+    <rect x="20" y="77" width="140" height="37" rx="8" fill="#f7e6dc"/>
+    <path d="M31 95h106" stroke="#d96d51" stroke-width="6" stroke-linecap="round"/>
+    <path d="M31 137h117M31 155h83M31 181h117M31 199h62" stroke="#b7c5bf" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="21" cy="137" r="3" fill="#d96d51"/><circle cx="21" cy="181" r="3" fill="#d96d51"/>
+  </g>
+</svg>

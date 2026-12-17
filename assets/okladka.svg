@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 760" role="img" aria-labelledby="title desc">
+  <title id="title">CV, które pasuje do oferty</title>
+  <desc id="desc">Okładka praktycznego poradnika i zeszytu ćwiczeń o dopasowywaniu CV do ogłoszenia o pracę.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f0e5"/>
+      <stop offset="1" stop-color="#e8e4d8"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="0.92" y2="1">
+      <stop offset="0" stop-color="#214d5a"/>
+      <stop offset="1" stop-color="#153943"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="760" rx="8" fill="url(#paper)"/>
+  <rect x="0" y="0" width="26" height="760" fill="#d5d0c4"/>
+  <path d="M26 0h534v760H26z" fill="url(#paper)"/>
+  <path d="M26 0h534v14H26z" fill="#d96d51"/>
+  <g opacity=".14" fill="#214d5a">
+    <circle cx="450" cy="520" r="142"/>
+    <circle cx="450" cy="520" r="104" fill="none" stroke="#214d5a" stroke-width="2"/>
+    <circle cx="450" cy="520" r="67" fill="none" stroke="#214d5a" stroke-width="2"/>
+  </g>
+  <text x="70" y="83" fill="#587177" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">PRAKTYCZNY PORADNIK</text>
+  <text x="70" y="110" fill="#587177" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">+ ZESZYT ĆWICZEŃ</text>
+  <path d="M70 132h95" stroke="#d96d51" stroke-width="4" stroke-linecap="round"/>
+  <text x="66" y="218" fill="#173a45" font-family="Arial, sans-serif" font-size="49" font-weight="800" letter-spacing="-2">CV, KTÓRE</text>
+  <text x="66" y="280" fill="#173a45" font-family="Arial, sans-serif" font-size="49" font-weight="800" letter-spacing="-2">PASUJE DO</text>
+  <text x="66" y="342" fill="#173a45" font-family="Arial, sans-serif" font-size="49" font-weight="800" letter-spacing="-2">OFERTY</text>
+  <text x="70" y="388" fill="#587177" font-family="Arial, sans-serif" font-size="17" font-weight="400">Jak dopasować swoje doświadczenie</text>
+  <text x="70" y="413" fill="#587177" font-family="Arial, sans-serif" font-size="17" font-weight="400">do ogłoszenia — bez pisania</text>
+  <text x="70" y="438" fill="#587177" font-family="Arial, sans-serif" font-size="17" font-weight="400">życiorysu od zera</text>
+
+  <g transform="translate(73 475)">
+    <rect x="8" y="18" width="165" height="202" rx="7" fill="#c9c4b8" opacity=".5"/>
+    <rect x="0" y="9" width="165" height="202" rx="7" fill="#fbfaf6" stroke="#d8d2c5"/>
+    <rect x="16" y="26" width="31" height="31" rx="15.5" fill="#d96d51"/>
+    <path d="M26 42h10M31 37v10" stroke="#fffaf2" stroke-width="2" stroke-linecap="round"/>
+    <rect x="59" y="32" width="76" height="8" rx="4" fill="#214d5a"/>
+    <rect x="59" y="47" width="51" height="6" rx="3" fill="#b6c7c2"/>
+    <path d="M19 82h124M19 96h101M19 110h116M19 145h124M19 159h83M19 173h112" stroke="#b6c7c2" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="28" cy="128" r="5" fill="#d96d51"/>
+    <circle cx="28" cy="191" r="5" fill="#d96d51"/>
+  </g>
+  <g transform="translate(281 511) rotate(-8)">
+    <rect width="165" height="202" rx="7" fill="#e2d7c8"/>
+    <rect x="8" y="8" width="149" height="186" rx="5" fill="#edf2ee" stroke="#c2d0cb"/>
+    <path d="M25 35h72M25 53h110M25 71h95M25 110h102M25 128h84M25 146h106" stroke="#9eb4ad" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="126" cy="35" r="14" fill="#d96d51"/>
+    <path d="m120 35 4 4 8-9" fill="none" stroke="#fffaf2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M25 89h62" stroke="#d96d51" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <rect x="70" y="708" width="420" height="2" fill="#c8c0b2"/>
+  <text x="70" y="737" fill="#587177" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">METODA • PRZYKŁADY • ARKUSZE • CHECKLISTY</text>
+</svg>

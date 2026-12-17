@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Jedno CV wysyłane do różnych ofert</title>
+  <desc id="desc">Trzy różne ogłoszenia i ten sam, niezmieniony dokument CV.</desc>
+  <rect x="1" y="1" width="638" height="398" rx="26" fill="#edf1ef" stroke="#d7e0dc"/>
+  <g transform="translate(36 57)">
+    <rect x="0" y="0" width="151" height="83" rx="12" fill="#fffdf8" stroke="#d9ddd7"/>
+    <circle cx="23" cy="24" r="8" fill="#d96d51"/>
+    <path d="M41 20h82M17 47h107M17 62h72" stroke="#b6c4be" stroke-width="6" stroke-linecap="round"/>
+    <rect x="0" y="100" width="151" height="83" rx="12" fill="#fffdf8" stroke="#d9ddd7"/>
+    <circle cx="23" cy="124" r="8" fill="#315d66"/>
+    <path d="M41 120h82M17 147h107M17 162h72" stroke="#b6c4be" stroke-width="6" stroke-linecap="round"/>
+    <rect x="0" y="200" width="151" height="83" rx="12" fill="#fffdf8" stroke="#d9ddd7"/>
+    <circle cx="23" cy="224" r="8" fill="#daa44f"/>
+    <path d="M41 220h82M17 247h107M17 262h72" stroke="#b6c4be" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M208 111c35 0 36 42 65 42M208 211c35 0 36 0 65 0M208 311c35 0 36-42 65-42" fill="none" stroke="#a8b8b2" stroke-width="3" stroke-dasharray="5 8"/>
+  <g transform="translate(314 65)">
+    <rect x="12" y="12" width="235" height="277" rx="17" fill="#153943" opacity=".1"/>
+    <rect x="0" y="0" width="235" height="277" rx="17" fill="#fffdf8" stroke="#d9ddd7"/>
+    <rect x="25" y="29" width="53" height="53" rx="26.5" fill="#dce8e2"/>
+    <circle cx="51.5" cy="46" r="9" fill="#315d66"/>
+    <path d="M35 68c3-10 30-10 33 0" fill="#315d66"/>
+    <path d="M96 42h91M96 59h72" stroke="#315d66" stroke-width="7" stroke-linecap="round"/>
+    <path d="M27 112h180M27 130h153M27 148h166M27 181h180M27 199h153M27 217h166M27 250h180" stroke="#c5ceca" stroke-width="7" stroke-linecap="round"/>
+    <path d="M27 163h122" stroke="#d96d51" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="27" cy="181" r="4" fill="#d96d51"/><circle cx="27" cy="250" r="4" fill="#d96d51"/>
+  </g>
+  <g transform="translate(559 189)">
+    <circle r="35" fill="#d96d51"/>
+    <path d="M-10 0h19M2-8l8 8-8 8" fill="none" stroke="#fffaf2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
